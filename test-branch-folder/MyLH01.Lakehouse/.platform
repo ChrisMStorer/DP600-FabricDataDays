@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Lakehouse",
+    "displayName": "MyLH01"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ea2f8b77-81e6-914b-4d18-472704f15e81"
+  }
+}
